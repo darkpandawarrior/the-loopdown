@@ -166,7 +166,7 @@ Each lesson goes out as one coordinated drop. dev.to, Hashnode and Medium use th
 
 ## Where it stands
 
-The repo started on 2026-07-19. The workflow in `.github/workflows/pipeline.yml` lints the voice, smoke-tests the renders and fails on registry drift. The registry shows six drafts. Four are dated after today and wait for their slot. Two, from 2026-11-03 and 2026-11-05, are past their date and still unpublished. The cadence I am aiming for is two to three posts a week from the backlog in `data/backlog.md`; I have not hit it yet.
+The repo started on 2026-07-19. The workflow in `.github/workflows/pipeline.yml` lints the voice, smoke-tests the renders and fails on registry drift. The registry shows six drafts, dated 2026-11-03 to 2026-11-14. As of 2026-12-09 all six are past their date and still unpublished. The cadence I am aiming for is two to three posts a week from the backlog in `data/backlog.md`; I have not hit it yet.
 
 ## Licence
 
