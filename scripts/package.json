@@ -24,6 +24,6 @@
   "dependencies": {
     "@resvg/resvg-js": "^2.6.2",
     "pdf-lib": "^1.17.1",
-    "playwright": "^1.62.1"
+    "playwright": "^1.65.2"
   }
 }
